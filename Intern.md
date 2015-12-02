@@ -3,7 +3,7 @@
 
 Sample for using Intern tests on BrowserStack infrastructure.
 
-###Pre-requisites
+###Prerequisites
 - We are assuming that the reader of this wiki already has some experience with Intern and a [BrowserStack Automate account](https://www.browserstack.com/users/sign_up).
 - We are using the [simple Intern Tutorial]() for this wiki. 
 
