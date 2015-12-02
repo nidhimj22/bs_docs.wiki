@@ -9,11 +9,12 @@ Sample for using Intern tests on BrowserStack infrastructure.
 
 ###Clone the repository
 ```bash
-https://github.com/theintern/intern-tutorial/tree/completed-tutorial
+git clone https://github.com/theintern/intern-tutorial.git
+cd intern-tutorial
+git checkout completed-tutorial
 ```
 ###Install the dependencies
 ```bash
-cd intern-tutorial
 npm install
 ```
 ###Running Intern tests on BrowserStack
