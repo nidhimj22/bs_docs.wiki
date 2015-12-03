@@ -16,7 +16,7 @@ npm install protractor
 ```
 
 ###Running Protractor tests on BrowserStack
-At this point, you have all tests ready and Protractor installed. The only thing that’s left is configuring to run the tests on BrowserStack. We’ll use the test runner to do this efficiently. 
+At this point, you have all tests ready and Protractor installed. The only thing that’s left is configuring to run the tests on BrowserStack. 
 The configuration file lets you change things like which browsers are used and how to connect to BrowserStack.
 Change conf.js to the following:
 
