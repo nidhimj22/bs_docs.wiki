@@ -48,31 +48,43 @@ You can also run tests on more than one browser at once. Change conf.js to:
 ```js
 // conf.js
 exports.config = {
-  framework: 'jasmine',
   seleniumAddress: 'http://hub.browserstack.com/wd/hub',
-  specs: ['spec.js'],
-  multiCapabilities: [{
-    'browserstack.user' : 'your username',
-    'browserstack.key' : 'your access key',
-    'browserName' : 'firefox'
-  }, {
-    'browserstack.user' : 'your username',
-    'browserstack.key' : 'your access key',
-    'browserName' : 'chrome'
-  }]
-}
+  specs: ['example_spec.js'],
+
+
+  multiCapabilities: [ {
+    browserName: 'Safari',
+    browser_version: '8.0',
+    os: 'OS X',
+    os_version: 'Yosemite',
+    resolution: '1024x768',
+
+    build: 'Sample Protractor Tests',
+    name: 'Sample Live Protractor Tests',
+
+    'browserstack.user': 'your username',
+    'browserstack.key': 'your access key'
+  },
+  {
+        browserName: 'Chrome',
+        browser_version: '36.0',
+        os: 'Windows',
+        os_version: '8.1',
+        resolution: '1024x768',
+
+        build: 'Sample Protractor Tests',
+        name: 'Sample Parallel Protractor tests',
+
+        'browserstack.debug': 'true',
+        'browserstack.user': 'your username',
+        'browserstack.key': 'your access key'
+    }]
+};
 ```
 
 With everything ready for testing, run your tests.
 ```bash
 protractor conf.js
-```
-
-###Note
-If you are in the process of writing tests and don’t want to create an entirely new configuration file, but just want to override a specific configuration option, you can specify it on the command-line. For example, to use the `Console` and `LcovHtml` reporters without putting them in the configuration, simply run Intern like this:
-
-```bash
-BROWSERSTACK_USERNAME=<your username> BROWSERSTACK_ACCESS_KEY=<your access key> ./node_modules/.bin/intern-runner config=tests/intern reporters=Console reporters=LcovHtml
 ```
 
 ###Further Reading
