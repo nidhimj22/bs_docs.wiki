@@ -1,11 +1,11 @@
  Integrate Intern with BrowserStack
 =========
 
-Sample for using Intern tests on BrowserStack infrastructure.
+Sample for running Intern tests on BrowserStack infrastructure.
 
 ###Prerequisites
 - We are assuming that the reader of this wiki already has some experience with Intern and a [BrowserStack Automate account](https://www.browserstack.com/users/sign_up).
-- We are using the [simple Intern Tutorial]() for this wiki. 
+- We are using the [simple Intern Tutorial](https://github.com/theintern/intern-tutorial/tree/completed-tutorial) for this wiki. 
 
 ###Clone the repository
 ```bash
@@ -18,7 +18,7 @@ git checkout completed-tutorial
 npm install
 ```
 ###Running Intern tests on BrowserStack
-At this point, you have all Intern tests ready and Intern is fully configured. The only thing that’s left to do is to run all the tests on BrowserStack. We’ll use the test runner to do this efficiently. 
+At this point, you have all Intern tests ready and Intern is installed. The only thing that’s left to do is to run all the tests on BrowserStack. We’ll use the test runner to do this efficiently. 
 
 The test runner is responsible for setting up and executing tests against all the environments specified in our configuration, as well as acting as the server for driving functional tests. Using the runner works basically the same as running `intern-client`, except that since we are using BrowserStack we also need to provide our BrowserStack credentials:
 
