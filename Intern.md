@@ -48,6 +48,6 @@ BROWSERSTACK_USERNAME=<your username> BROWSERSTACK_ACCESS_KEY=<your access key> 
 
 ###Further Reading
 - You can read further about [Intern](https://theintern.github.io/) in this [tutorial](https://github.com/theintern/intern-tutorial/tree/completed-tutorial).
-- Read [BrowserStack documentation](https://www.browserstack.com/automate) for popular languages to make integration with BrowserStack much faster.
+- Read [BrowserStack documentation](https://www.browserstack.com/automate) for popular languages to make testing with BrowserStack simpler.
 
 Happy Testing!
