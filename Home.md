@@ -10,7 +10,7 @@ Have a look at the relevant pages and check if your query is already answered or
   - [[C#|C#]]
   - [[PHP|PHP]]
   - [[Perl|Perl]]
-  - [[Node.js|Nodejs]]
+  - [[Node.js|Node.js]]
 - Frameworks
   - [[Intern|Intern]]
 - CI Systems
