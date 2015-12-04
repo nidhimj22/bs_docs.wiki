@@ -17,10 +17,8 @@ TODO
 ```
 
 ## Running behind proxy 
-Run your tests from behind your local proxy. Use the [patch](https://gist.github.com/sankha93/c343ec86f66dc6586c58) for your tests.  
-```
-TODO
-```
+Run your tests from behind your local proxy. 
+Use the [patch](https://gist.github.com/sankha93/c343ec86f66dc6586c58) for your tests.  
 
 ###Further Reading
 - [BrowserStack documentation for Automate](https://browserstack.com/automate/python) 
