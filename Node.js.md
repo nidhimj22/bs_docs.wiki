@@ -1,8 +1,28 @@
-## Session ID 
+This wiki provides information and helpful tweaks to run your Node.js tests on the BrowserStack selenium cloud infrastructure.
 
+## Configuring
+To run your test on BrowserStack, refer to [BrowserStack documentation](https://www.browserstack.com/automate/node)
+
+## Getting the Session ID 
 To get the session ID of a session 
-
-` driver.session_.then(function(sessionData) {
+```
+ driver.session_.then(function(sessionData) {
     console.log(sessionData.id_);
 });
-`
+```
+
+## Disabling Browser Cookies
+You can disable browser cookies using below code
+```
+TODO
+```
+## Running behind proxy 
+Run your tests from behind your local proxy
+```
+TODO
+```
+###Further Reading
+- [BrowserStack documentation for Automate](https://www.browserstack.com/automate/node) 
+- [Selenium WebDriver](http://www.seleniumhq.org/docs/03_webdriver.jsp)
+
+Happy Testing!
