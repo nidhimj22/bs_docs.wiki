@@ -14,6 +14,7 @@ SessionId sessionId = sessionIdProperty.GetValue(driver, null) as SessionId;
 Console.WriteLine(sessionId.ToString()); 
 ```
 
+<!---
 ## Disabling Browser Cookies
 ```
 TODO
@@ -24,6 +25,7 @@ Run your tests from behind your local proxy
 ```
 TODO
 ```
+--->
 
 ###Further Reading
 - [BrowserStack documentation for Automate](https://browserstack.com/automate/c-sharp) 
