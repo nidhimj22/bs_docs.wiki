@@ -1,24 +1,7 @@
- Integrate CapyBara with BrowserStack
-=========
+This wiki provides information and helpful tweaks to run your CapyBara tests on the BrowserStack selenium cloud infrastructure.
 
-Sample for running CapyBara tests on BrowserStack infrastructure.
-
-###Prerequisites
-- We are assuming that the reader of this wiki already has some experience with CapyBara and a [BrowserStack Automate account](https://www.browserstack.com/users/sign_up).
-- We are using the [simple CapyBara Test](https://github.com/browserstack/automate-ruby-samples/tree/master/capybara) for this wiki.
-
-###Get the Sample Example
-You can download the sample example from the [BrowserStack Sample repository](https://github.com/browserstack/automate-ruby-samples/tree/master/capybara).
-
-###Install the dependencies
-```bash
-bundle install
-```
-
-###Running CapyBara tests on BrowserStack
-At this point, you have all tests ready and CapyBara installed. The only thing that’s left is configuring to run the tests on BrowserStack. 
-We will change env.rb in features/support 
-
+###Configuring
+We will change env.rb in features/support to run the tests on BrowserStack. 
 ```
 //features/support/env.rb
 require 'selenium/webdriver'
@@ -55,7 +38,7 @@ Capybara.app_host = "http://www.google.com"
 Capybara.run_server = false
 ```
 
-With everything ready for testing, run your tests.
+Commands to run your tests.
 ```bash
 cucumber BS_USERNAME=<username> BS_AUTHKEY=<access-key> SELENIUM_PLATFORM=<platform> SELENIUM_BROWSER=<browser-name>
 ```
@@ -73,9 +56,9 @@ or
 cucumber BS_USERNAME=<username> BS_AUTHKEY=<access-key> BS_AUTOMATE_OS="OS X" BS_AUTOMATE_OS_VERSION="Mountain Lion" SELENIUM_BROWSER="chrome"
 ```
 
-
 ###Further Reading
-- You can read further about [CapyBara](http://jnicklas.github.io/capybara/) in this [sample](https://github.com/browserstack/automate-ruby-samples/tree/master/capybara).
-- Read [BrowserStack documentation](https://www.browserstack.com/automate) for popular languages to make testing with BrowserStack simpler.
+- [CapyBara](http://jnicklas.github.io/capybara/)
+- [CapyBara Sample](https://github.com/browserstack/automate-ruby-samples/tree/master/capybara)
+- [BrowserStack documentation for Automate](https://www.browserstack.com/automate)
 
 Happy Testing!
