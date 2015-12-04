@@ -48,3 +48,9 @@ Run your tests from behind your local proxy
 ```
 TODO
 ```
+
+###Further Reading
+- [BrowserStack documentation for Automate](https://browserstack.com/automate/java) 
+- [Selenium WebDriver](http://www.seleniumhq.org/docs/03_webdriver.jsp)
+
+Happy Testing!
