@@ -10,11 +10,12 @@ To get the session ID of a session
 driver.session_id
 ```
 
-
+<!---
 ## Disabling Browser Cookies
 ```
 TODO
 ```
+--->
 
 ## Running behind proxy 
 Run your tests from behind your local proxy. 
