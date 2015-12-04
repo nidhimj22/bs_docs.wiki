@@ -1,22 +1,9 @@
  Integrate Protractor with BrowserStack
 =========
 
-Sample for running Protractor tests on BrowserStack infrastructure.
+This wiki provides information and helpful tweaks to run your Protractor tests on the BrowserStack selenium cloud infrastructure.
 
-###Prerequisites
-- We are assuming that the reader of this wiki already has some experience with Protractor and a [BrowserStack Automate account](https://www.browserstack.com/users/sign_up).
-- We are using the [simple Protractor Example](https://github.com/angular/protractor/tree/master/example) for this wiki. 
-
-###Get the Sample Example
-You can download the sample example from the [Protractor Github repository](https://github.com/angular/protractor/tree/master/example).
-
-###Install the dependencies
-```bash
-npm install protractor
-```
-
-###Running Protractor tests on BrowserStack
-At this point, you have all tests ready and Protractor installed. The only thing that’s left is configuring to run the tests on BrowserStack. 
+###Configuring
 The configuration file lets you change things like which browsers are used and how to connect to BrowserStack.
 Change conf.js to the following:
 
@@ -82,13 +69,9 @@ exports.config = {
 };
 ```
 
-With everything ready for testing, run your tests.
-```bash
-protractor conf.js
-```
-
 ###Further Reading
-- You can read further about [Protractor](https://angular.github.io/protractor/) in this [tutorial](https://angular.github.io/protractor/#/tutorial).
-- Read [BrowserStack documentation](https://www.browserstack.com/automate) for popular languages to make testing with BrowserStack simpler.
+- [Protractor](https://angular.github.io/protractor/) 
+- [Protractor Tutorial](https://angular.github.io/protractor/#/tutorial).
+- [BrowserStack documentation for Automate](https://www.browserstack.com/automate)
 
 Happy Testing!
