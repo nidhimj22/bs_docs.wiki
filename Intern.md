@@ -1,6 +1,3 @@
- Integrate Intern with BrowserStack
-=========
-
 This wiki provides information and helpful tweaks to run your Intern tests on the BrowserStack selenium cloud infrastructure.
 
 ### Configuring
