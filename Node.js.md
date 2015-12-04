@@ -19,7 +19,11 @@ TODO
 ## Running behind proxy 
 Run your tests from behind your local proxy
 ```
-TODO
+var driver = new webdriver.Builder().
+  usingServer('http://hub.browserstack.com/wd/hub').
+  withCapabilities(capabilities).
+  usingWebDriverProxy(proxy).
+  build();
 ```
 ###Further Reading
 - [BrowserStack documentation for Automate](https://www.browserstack.com/automate/node) 
