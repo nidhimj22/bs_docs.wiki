@@ -12,16 +12,19 @@ You can disable browser cookies using below code
 #### Chrome
 ```
 WebDriver driver;
+
 ChromeOptions options = new ChromeOptions();  
 Map<String, Object> prefs = new HashMap<String, Object>();   
 prefs.put("profile.default_content_settings.cookies", 2);  
 options.setExperimentalOption("prefs", prefs);
+
 driver = new ChromeDriver(options);
 ```
 #### Firefox
 ```
 FirefoxProfile profile = new ProfilesIni().getProfile("default");
 profile.setPreference("network.cookie.cookieBehavior", 2);
+
 driver = new FirefoxDriver(profile);
 ```
 <!---
