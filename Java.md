@@ -1,15 +1,18 @@
 This wiki provides information and helpful tweaks to run your Java tests on the BrowserStack selenium cloud infrastructure.
 
 ## Configuring
-To run your tests on BrowserStack, refer to [BrowserStack documentation](https://browserstack.com/automate/java)
+To run your test on BrowserStack, refer to [BrowserStack documentation](https://browserstack.com/automate/java)
+
 
 ## Getting the Session ID 
 To get the session ID of a session 
 
 ` driver.getSessionId() `
 
+
 ## Disabling Browser Cookies
 You can disable browser cookies using below code
+
 
 #### Chrome
 ```
@@ -37,6 +40,7 @@ String command = "REG ADD \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\
 Runtime.getRuntime().exec(command);
 ```
 --->
+
 
 ## Running behind proxy 
 Run your tests from behind your local proxy
