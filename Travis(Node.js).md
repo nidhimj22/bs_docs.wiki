@@ -2,6 +2,8 @@ This wiki provides information to integrate BrowserStack with [Travis](https://t
 
 ###Configuring
 There are some variables you need to set in [.travis.yml](http://about.travis-ci.org/docs/user/getting-started/#Step-three%3A-Add-.travis.yml-file-to-your-repository) - grid config, username, access key etc. 
+BrowserStack recommends you encrypt variables like username and access key. Travis enables the user to encrypt any environment variable key-value pair, by using the command `encrypt`. This functionality allows you to keep the contents of the encrypted variable private. Both public and private environment variables are set in the `env` section, under `global`.
+
 ```
 ```
 ###Further Reading
