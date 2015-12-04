@@ -24,9 +24,11 @@ FirefoxProfile profile = new ProfilesIni().getProfile("default");
 profile.setPreference("network.cookie.cookieBehavior", 2);
 driver = new FirefoxDriver(profile);
 ```
+<!---
 #### IE
 Editing the registry does the trick
 ```
 String command = "REG ADD \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\      \" /v 1A10 /t REG_DWORD /d 0X3 /f";
 Runtime.getRuntime().exec(command);
 ```
+--->
