@@ -4,10 +4,21 @@ This wiki provides information and helpful tweaks to run your Java tests on the 
 Run your test on BrowserStack
 
 ## Get Session ID 
-
 To get the session ID of a session 
 
 ` driver.getSessionId() `
+
+## Make tests faster
+Use our fast selenium patch to speed up your tests
+
+## Run tests in parallel
+Run your Java test in parallel to optimise performance
+
+## Test internal websites
+Use our local binary to test your internal websites on BrowserStack
+
+## Run behind proxy 
+Run your tests from behind your local proxy
 
 ## Disabling Browser Cookies
 You can disable browser cookies using below code
