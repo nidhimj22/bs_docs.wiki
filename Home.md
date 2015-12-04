@@ -17,6 +17,7 @@ Have a look at the relevant pages and check if your query is already answered or
   - [[Galen|Galen]]
   - [[Protractor|Protractor]]
   - [[SpecFlow|SpecFlow]]
+  - [[GEB|GEB]]
 - Continuous Integration
   - [[Travis(Node.js)|Travis(Node.js)]]
 - JavaScript Testing
