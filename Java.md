@@ -1,4 +1,6 @@
-## Session ID 
+This wiki provides information and helpful tweaks to run your Java tests on the BrowserStack selenium cloud infrastructure.
+
+## Get Session ID 
 
 To get the session ID of a session 
 
