@@ -11,11 +11,14 @@ To get the session ID of a session
 });
 ```
 
+<!---
 ## Disabling Browser Cookies
 You can disable browser cookies using below code
 ```
 TODO
 ```
+--->
+
 ## Running behind proxy 
 Run your tests from behind your local proxy
 ```
