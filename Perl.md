@@ -10,7 +10,7 @@ To get the session ID of a session
 $driver->id();
 ```
 
-
+<!---
 ## Disabling Browser Cookies
 ```
 TODO
@@ -21,6 +21,7 @@ Run your tests from behind your local proxy
 ```
 TODO
 ```
+--->
 
 ###Further Reading
 - [BrowserStack documentation for Automate](https://browserstack.com/automate/perl) 
