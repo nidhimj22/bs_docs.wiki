@@ -22,7 +22,7 @@ Run your tests from behind your local proxy
 var driver = new webdriver.Builder().
   usingServer('http://hub.browserstack.com/wd/hub').
   withCapabilities(capabilities).
-  usingWebDriverProxy(proxy).
+  usingWebDriverProxy("proxy.org:8080").
   build();
 ```
 ###Further Reading
