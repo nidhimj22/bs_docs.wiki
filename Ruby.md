@@ -19,7 +19,7 @@ TODO
 ## Running behind proxy 
 Run your tests from behind your local proxy
 ```
-TODO
+@driver.proxy = Selenium::Proxy.new(:http => "proxy.org:8080")
 ```
 
 ###Further Reading
