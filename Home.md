@@ -13,4 +13,6 @@ Have a look at the relevant pages and check if your query is already answered or
   - [[Node.js|Node.js]]
 - Frameworks
   - [[Intern|Intern]]
+  - [[Protractor|Protractor]]
+  - [[CapyBara|CapyBara]]
 - CI Systems
