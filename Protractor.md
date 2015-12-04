@@ -1,6 +1,3 @@
- Integrate Protractor with BrowserStack
-=========
-
 This wiki provides information and helpful tweaks to run your Protractor tests on the BrowserStack selenium cloud infrastructure.
 
 ###Configuring
