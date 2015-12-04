@@ -27,7 +27,3 @@ TODO
 - [Selenium WebDriver](http://www.seleniumhq.org/docs/03_webdriver.jsp)
 
 Happy Testing!
-
-## Session ID 
-
-To get the session ID of a session 
