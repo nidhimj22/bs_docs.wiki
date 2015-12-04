@@ -15,6 +15,7 @@ Have a look at the relevant pages and check if your query is already answered or
   - [[CapyBara|CapyBara]]
   - [[Intern|Intern]]
   - [[Protractor|Protractor]]
-- CI Systems
+- Continuous Integration
   - [[Travis(Node.js)|Travis(Node.js)]]
-  
+- JavaScript Testing
+  - [[JavaScript Testing|JavaScript Testing]]
