@@ -6,8 +6,9 @@ To run your test on BrowserStack, refer to [BrowserStack documentation](https://
 
 ## Getting the Session ID 
 To get the session ID of a session 
-
-` driver.getSessionId() `
+```
+driver.getSessionId()
+```
 
 
 ## Disabling Browser Cookies
