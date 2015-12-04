@@ -8,9 +8,6 @@ To get the session ID of a session
 
 ` driver.getSessionId() `
 
-## Running behind proxy 
-Run your tests from behind your local proxy
-
 ## Disabling Browser Cookies
 You can disable browser cookies using below code
 
@@ -40,3 +37,6 @@ String command = "REG ADD \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\
 Runtime.getRuntime().exec(command);
 ```
 --->
+
+## Running behind proxy 
+Run your tests from behind your local proxy
