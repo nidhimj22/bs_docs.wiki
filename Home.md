@@ -13,11 +13,12 @@ Have a look at the relevant pages and check if your query is already answered or
   - [[Node.js|Node.js]]
 - Frameworks
   - [[CapyBara|CapyBara]]
-  - [[Intern|Intern]]
+  - [[Codeception|Codeception]]
   - [[Galen|Galen]]
+  - [[GEB|GEB]]
+  - [[Intern|Intern]]
   - [[Protractor|Protractor]]
   - [[SpecFlow|SpecFlow]]
-  - [[GEB|GEB]]
 - Continuous Integration
   - [[Travis(Node.js)|Travis(Node.js)]]
 - JavaScript Testing
