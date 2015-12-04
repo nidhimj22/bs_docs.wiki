@@ -1,21 +1,12 @@
 This wiki provides information and helpful tweaks to run your Java tests on the BrowserStack selenium cloud infrastructure.
 
 ## Configuring
-Run your test on BrowserStack
+To run your test on BrowserStack, refer to [BrowserStack documentation](https://browserstack.com/automate/languages)
 
 ## Getting the Session ID 
 To get the session ID of a session 
 
 ` driver.getSessionId() `
-
-## Making tests faster
-Use our fast selenium patch to speed up your tests
-
-## Running tests in parallel
-Run your Java test in parallel to optimise performance
-
-## Testing internal websites
-Use our local binary to test your internal websites on BrowserStack
 
 ## Running behind proxy 
 Run your tests from behind your local proxy
@@ -49,3 +40,12 @@ String command = "REG ADD \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\
 Runtime.getRuntime().exec(command);
 ```
 --->
+
+## Making tests faster
+Use our fast selenium patch to speed up your tests
+
+## Running tests in parallel
+Run your Java test in parallel to optimise performance
+
+## Testing internal websites
+Use our local binary to test your internal websites on BrowserStack
