@@ -32,7 +32,7 @@ BROWSERSTACK_USERNAME=<your username> BROWSERSTACK_ACCESS_KEY=<your access key> 
 
 ###Further Reading
 - [Intern](https://theintern.github.io/)
-- [Intern Tutorial](https://github.com/theintern/intern-tutorial/tree/completed-tutorial).
-- [BrowserStack documentation](https://www.browserstack.com/automate/languages) for all popular languages.
+- [Intern Tutorial](https://github.com/theintern/intern-tutorial/tree/completed-tutorial)
+- [BrowserStack documentation for Automate](https://www.browserstack.com/automate/languages) 
 
 Happy Testing!
