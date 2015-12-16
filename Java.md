@@ -49,6 +49,27 @@ Run your tests from behind your local proxy
 TODO
 ```
 -->
+## ChromeOptions 
+
+You can add ChromeOptions capabilities while using the Chrome. 
+
+Example to always accept notifications in Chrome
+
+```
+ desiredCapabilities caps = new DesiredCapabilities();
+ caps.setCapability("browser", "Chrome");
+ caps.setCapability("browser_version", "46");  
+ ChromeOptions options = new ChromeOptions();
+ Map<String, Object> prefs = new HashMap<String, Object>();
+ Map<String, Object> profile = new HashMap<String, Object>();
+ Map<String, Object> contentSettings = new HashMap<String, Object>();
+ contentSettings.put("notifications", 1);
+ profile.put("managed_default_content_settings", contentSettings);
+ prefs.put("profile", profile);
+ options.setExperimentalOption("prefs", prefs);
+ caps.setCapability(ChromeOptions.CAPABILITY, options);
+ WebDriver driver = new RemoteWebDriver(new URL(URL), caps);   
+```
 
 ## Rest API 
 You can also use the BrowserStack Automate REST API.
