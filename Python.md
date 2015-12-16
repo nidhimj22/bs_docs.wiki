@@ -23,7 +23,8 @@ Use this [patch](https://gist.github.com/sankha93/c343ec86f66dc6586c58) for your
 
 
 ## Keep Alive 
-To use the keep alive header for connection between client and BrowserStack Selenium Hub. 
+To use the keep alive header for connection between client and BrowserStack Selenium Hub.
+ 
 Use this [patch](https://gist.github.com/akhillb/41911f69315d75dd1c1c) for your tests.
 
 ## Rest API 
