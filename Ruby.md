@@ -23,11 +23,6 @@ Run your tests from behind your local proxy
 @driver.proxy = Selenium::Proxy.new(:http => "proxy.org:8080")
 ```
 
-
-## Keep Alive 
-To use the keep alive header for connection between client and BrowserStack Selenium Hub. 
-Use this [patch](https://gist.github.com/akhillb/41911f69315d75dd1c1c) for your tests.
-
 ## Rest API 
 You can also use the BrowserStack Automate REST API.
 Use this [snippet](https://gist.github.com/akhillb/41911f69315d75dd1c1c) to use the REST API.  
