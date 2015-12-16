@@ -18,8 +18,7 @@ TODO
 --->
 
 ## Running behind proxy 
-Run your tests from behind your local proxy. 
-Use this [patch](https://gist.github.com/sankha93/c343ec86f66dc6586c58) for your tests.  
+Run your tests from behind your local proxy. Just set the appropriate proxy environment variable (HTTP_PROXY if it is a HTTP proxy, HTTPS_PROXY if it is a HTTPS proxy, etc.) before running the tests.  
 
 
 ## Keep Alive 
